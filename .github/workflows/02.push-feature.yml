@@ -1,0 +1,16 @@
+name: 02 Push Feature
+
+on:
+  push:
+    branches:
+      - 'feature/**'
+
+jobs:
+  show-pom:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout código
+        uses: actions/checkout@v3
+
+      - name: Visualizar el pom.xml
+        run: cat pom.xml
